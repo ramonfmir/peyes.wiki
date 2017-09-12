@@ -1,0 +1,2 @@
+* Download Raspbian: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/)
+* Raspberry Pi Zero W headless setup: [https://davidmaitland.me/2015/12/raspberry-pi-zero-headless-setup/](https://davidmaitland.me/2015/12/raspberry-pi-zero-headless-setup/)
