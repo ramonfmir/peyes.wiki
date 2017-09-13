@@ -1,3 +1,4 @@
 * Download Raspbian: [https://www.raspberrypi.org/downloads/raspbian/](https://www.raspberrypi.org/downloads/raspbian/)
 * Raspberry Pi Zero W headless setup: [https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/](https://www.thepolyglotdeveloper.com/2016/06/connect-raspberry-pi-zero-usb-cable-ssh/)
 * Connect the Pi to the internet from a Mac through USB [https://stevegrunwell.com/blog/raspberry-pi-zero-share-internet/](https://stevegrunwell.com/blog/raspberry-pi-zero-share-internet/)
+* OpenCV + Python installation [http://tutorial.cytron.com.my/2017/08/16/raspberry-pi-zero-w-pi-camera-application/](http://tutorial.cytron.com.my/2017/08/16/raspberry-pi-zero-w-pi-camera-application/)
